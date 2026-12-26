@@ -4,3 +4,6 @@ node_modules/
 *.zip
 *.PNG
 *.png
+
+# Internes CRM, bleibt nur lokal
+admin.html

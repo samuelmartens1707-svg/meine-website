@@ -3,3 +3,8 @@
 .DS_Store
 node_modules
 IMG_1535.PNG
+
+.env
+admin.html
+*.zip
+*.PNG
